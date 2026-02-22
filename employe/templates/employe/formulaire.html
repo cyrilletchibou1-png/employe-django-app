@@ -1,0 +1,18 @@
+{%  extends "employe/base.html" %}
+
+ 
+
+{% block  content  %}
+<form method="post" class="form">
+    <h1> {{ type }} un employés</h1>
+     
+    {% csrf_token %}
+    {{form.nom}}
+    {{form.email}}
+    {{form.post}}
+    {{form.salaie}}
+    <button>enregistrer</button>
+</form>
+
+ 
+ {% endblock %}  

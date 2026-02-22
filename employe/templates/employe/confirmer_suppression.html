@@ -1,0 +1,17 @@
+{%  extends "employe/base.html" %}
+
+ 
+
+{% block  content  %}
+<form method="post" class="form">
+ {% csrf_token %}
+    <span>Es tu sure de supprimer <span> {{employe.nom }}:{{ employe.post }} </span> ?</span>
+ 
+    <button  class='supp'>oui supprimer</button>
+    <a href="{% url 'liste_employes' %}"><button type='button'>
+    Non    
+    </button></a>
+</form>
+
+ 
+ {% endblock %}  
